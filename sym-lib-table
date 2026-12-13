@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "current_sense_module") (type "KiCad") (uri "${KIPRJMOD}/current_sense_module.kicad_sym") (options "") (descr ""))
+)
