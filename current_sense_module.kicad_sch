@@ -2448,13 +2448,13 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "058b7140-7e60-4842-982d-6e026f855d15")
-		(property "Reference" "JP1"
+		(property "Reference" "JP3"
 			(at 76.2 104.1399 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2476,7 +2476,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
 			(at 78.74 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -2543,7 +2543,7 @@
 		(instances
 			(project "current_sense_module"
 				(path "/eced81c6-6b7d-4739-91f2-ebd896df7281"
-					(reference "JP1")
+					(reference "JP3")
 					(unit 1)
 				)
 			)
@@ -2582,7 +2582,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 182.88 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -2606,6 +2606,28 @@
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 182.88 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 182.88 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S5.1" ""
+			(at 182.88 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2808,7 +2830,7 @@
 				)
 			)
 		)
-		(property "Value" "RH-5003"
+		(property "Value" "RH-5011"
 			(at 77.724 130.048 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2818,7 +2840,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Loop_D2.60mm_Drill1.6mm_Beaded"
 			(at 72.39 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -2842,6 +2864,39 @@
 		)
 		(property "Description" "test point"
 			(at 72.39 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 72.39 127 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S5.1" ""
+			(at 72.39 127 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "net" "Vldo"
+			(at 72.39 127 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2927,6 +2982,28 @@
 				)
 			)
 		)
+		(property "KLC_S3.3" ""
+			(at 172.72 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S5.1" ""
+			(at 172.72 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "6"
 			(uuid "92e42b58-d29f-45be-8d4f-b1fc237a6cab")
 		)
@@ -2983,7 +3060,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "RH-5003"
+		(property "Value" "RH-5011"
 			(at 223.52 105.4099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2994,7 +3071,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Loop_D2.60mm_Drill1.6mm_Beaded"
 			(at 227.33 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -3017,6 +3094,39 @@
 			)
 		)
 		(property "Description" "test point"
+			(at 222.25 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 222.25 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S5.1" ""
+			(at 222.25 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "net" "Vo"
 			(at 222.25 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -3094,6 +3204,28 @@
 			)
 		)
 		(property "Description" "0.1A Low Dropout regulator, positive, 12V fixed output, SOT-89-3"
+			(at 52.07 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 52.07 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S5.1" ""
 			(at 52.07 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -3207,12 +3339,12 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4a1fe6d6-16a0-4821-9336-b505c46bb72b")
-		(property "Reference" "JP2"
+		(property "Reference" "JP1"
 			(at 196.85 116.8399 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3234,7 +3366,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
 			(at 194.31 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -3301,7 +3433,7 @@
 		(instances
 			(project "current_sense_module"
 				(path "/eced81c6-6b7d-4739-91f2-ebd896df7281"
-					(reference "JP2")
+					(reference "JP1")
 					(unit 1)
 				)
 			)
@@ -3340,7 +3472,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 173.99 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -3364,6 +3496,28 @@
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 173.99 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 173.99 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S5.1" ""
+			(at 173.99 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3409,7 +3563,7 @@
 				)
 			)
 		)
-		(property "Value" "RH-5003"
+		(property "Value" "RH-5011"
 			(at 52.324 85.09 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3419,7 +3573,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Loop_D2.60mm_Drill1.6mm_Beaded"
 			(at 46.99 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -3443,6 +3597,39 @@
 		)
 		(property "Description" "test point"
 			(at 46.99 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 46.99 86.36 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S5.1" ""
+			(at 46.99 86.36 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "net" "Vaux"
+			(at 46.99 86.36 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3498,7 +3685,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "current_sense_module:KFA101610162P"
 			(at 161.29 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -3531,6 +3718,28 @@
 				)
 			)
 		)
+		(property "KLC_S3.3" ""
+			(at 161.29 71.12 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S5.1" ""
+			(at 161.29 71.12 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "659b6058-10dc-45dc-a83b-84901effec8f")
 		)
@@ -3553,12 +3762,12 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6b1416d2-dbbc-4216-ad11-0804091c1f0c")
-		(property "Reference" "JP3"
+		(property "Reference" "JP2"
 			(at 196.85 135.8899 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3580,7 +3789,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
 			(at 194.31 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -3647,7 +3856,7 @@
 		(instances
 			(project "current_sense_module"
 				(path "/eced81c6-6b7d-4739-91f2-ebd896df7281"
-					(reference "JP3")
+					(reference "JP2")
 					(unit 1)
 				)
 			)
@@ -3676,7 +3885,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "RH-5003"
+		(property "Value" "RH-5011"
 			(at 48.26 89.154 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3687,7 +3896,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Loop_D2.60mm_Drill1.6mm_Beaded"
 			(at 52.07 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -3710,6 +3919,39 @@
 			)
 		)
 		(property "Description" "test point"
+			(at 46.99 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 46.99 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S5.1" ""
+			(at 46.99 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "net" "GND"
 			(at 46.99 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -3754,7 +3996,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "RH-5003"
+		(property "Value" "RH-5011"
 			(at 223.52 111.7599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3765,7 +4007,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Loop_D2.60mm_Drill1.6mm_Beaded"
 			(at 227.33 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -3788,6 +4030,39 @@
 			)
 		)
 		(property "Description" "test point"
+			(at 222.25 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 222.25 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S5.1" ""
+			(at 222.25 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "net" "GND"
 			(at 222.25 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -3911,7 +4186,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "RH-5003"
+		(property "Value" "RH-5011"
 			(at 160.02 88.8999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3922,7 +4197,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Loop_D2.60mm_Drill1.6mm_Beaded"
 			(at 156.21 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -3945,6 +4220,39 @@
 			)
 		)
 		(property "Description" "test point"
+			(at 161.29 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 161.29 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S5.1" ""
+			(at 161.29 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "net" "Vn"
 			(at 161.29 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -4078,7 +4386,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 40.64 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -4102,6 +4410,28 @@
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 40.64 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 40.64 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S5.1" ""
+			(at 40.64 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4394,7 +4724,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "current_sense_module:KFA101610162P"
 			(at 113.03 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -4418,6 +4748,28 @@
 		)
 		(property "Description" "Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 113.03 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 113.03 71.12 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S5.1" ""
+			(at 113.03 71.12 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4465,7 +4817,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "RH-5003"
+		(property "Value" "RH-5011"
 			(at 93.98 106.6799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4476,7 +4828,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Loop_D2.60mm_Drill1.6mm_Beaded"
 			(at 97.79 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -4499,6 +4851,39 @@
 			)
 		)
 		(property "Description" "test point"
+			(at 92.71 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 92.71 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S5.1" ""
+			(at 92.71 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "net" "VDD"
 			(at 92.71 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -4709,7 +5094,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 62.23 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -4733,6 +5118,28 @@
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 62.23 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 62.23 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S5.1" ""
+			(at 62.23 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4788,7 +5195,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "current_sense_module:KFA101610162P"
 			(at 39.37 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -4811,6 +5218,28 @@
 			)
 		)
 		(property "Description" "Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 39.37 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 39.37 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S5.1" ""
 			(at 39.37 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -5092,7 +5521,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "RH-5003"
+		(property "Value" "RH-5011"
 			(at 116.84 87.6299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5103,7 +5532,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Loop_D2.60mm_Drill1.6mm_Beaded"
 			(at 120.65 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -5126,6 +5555,39 @@
 			)
 		)
 		(property "Description" "test point"
+			(at 115.57 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 115.57 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S5.1" ""
+			(at 115.57 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "net" "Vp"
 			(at 115.57 86.36 0)
 			(hide yes)
 			(show_name no)
